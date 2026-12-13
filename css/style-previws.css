@@ -1,0 +1,29 @@
+* {
+     margin: 0;
+    padding: 0;
+}
+img {
+    width: 100vw;
+    object-fit: contain;
+}
+
+::-webkit-scrollbar {
+     width: 0px;
+     height: 0px;
+}
+
+a {
+    display: block;
+    color: white;
+    background-color: rgb(106, 2, 2);
+    padding: 10px;
+    margin-top: -5px;
+
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+a:hover {
+    background-color: rgb(255, 0, 0);
+}
